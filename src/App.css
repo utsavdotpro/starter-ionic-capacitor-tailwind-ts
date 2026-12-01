@@ -1,6 +1,6 @@
 @import 'tailwindcss';
 
-@plugin 'tailwindcss-safe-area';
+@import 'tailwindcss-safe-area';
 
 /*
   The default border color has changed to `currentcolor` in Tailwind CSS v4,
